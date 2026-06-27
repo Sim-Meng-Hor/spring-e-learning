@@ -1,0 +1,18 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/elearning
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:postgresql://localhost:9090/db_elearning
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: 1234
+  application:
+    name: spring-e-learning
+server:
+  port: 9090
